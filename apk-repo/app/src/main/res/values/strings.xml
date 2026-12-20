@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV M3U</string>
+    <!-- Trocar pelo endereço do Cloudflare, ex.: https://tv-m3u.pages.dev -->
+    <string name="start_url">https://tv-m3u.kesseli83.workers.dev</string>
+</resources>
